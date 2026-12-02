@@ -37,7 +37,7 @@ def test_workflow_read(workflow_model, users, logged_client, default_workflow_js
     other_response = user_client2.get(f"{resource_config.url_prefix}/{draft_json['id']}/draft")
 
     assert owner_response.status_code == 200
-    assert other_response.status_code == 403
+    assert other_response.status_code == 404
 
     owner_records = user_client1.get(f"/user{resource_config.url_prefix}")
     assert owner_records.status_code == 200
