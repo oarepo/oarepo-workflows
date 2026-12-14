@@ -16,4 +16,4 @@ def action_resolver() -> ServiceResultResolver:
     return ServiceResultResolver(service_id="action_need", type_key="action_need")
 
 
-action_resolver.type_key = "action_need"  # ty: ignore[unresolved-attribute]
+action_resolver.type_key = "action_need"  # ty: ignore[missing-attribute]

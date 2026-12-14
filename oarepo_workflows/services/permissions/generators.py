@@ -294,7 +294,7 @@ class IfInState(RecipientGeneratorMixin, ConditionalGenerator):
     def _condition(self, record: Record | None = None, **context: Any) -> bool:
         """Check if the record is in the state."""
         try:
-            return record.state in self.state  # ty: ignore[unresolved-attribute]
+            return record.state in self.state  # ty: ignore[missing-attribute]
         except AttributeError:
             return False
 
